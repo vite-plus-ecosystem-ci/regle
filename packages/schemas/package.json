@@ -36,7 +36,7 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "build": "tsdown",
+    "build": "vp pack",
     "build:sourcemaps": "tsdown --config=tsdown.sourcemap.ts",
     "dev": "tsdown --config=tsdown.dev.ts --watch",
     "test": "echo 'no tests'"
@@ -54,11 +54,9 @@
     "@typescript/native": "catalog:",
     "@vue/test-utils": "catalog:",
     "publint": "catalog:",
-    "tsdown": "catalog:",
     "type-fest": "catalog:",
     "typescript": "catalog:",
     "valibot": "catalog:",
-    "vitest": "catalog:",
     "vue": "catalog:",
     "vue-tsc": "catalog:",
     "zod": "catalog:"
