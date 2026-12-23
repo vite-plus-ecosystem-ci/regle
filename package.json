@@ -80,7 +80,7 @@
     "nuxt": "catalog:",
     "playwright": "catalog:",
     "playwright-core": "catalog:",
-    "rolldown": "1.5.0",
+    "rolldown": "1.5.1",
     "semver": "7.8.6",
     "size-limit": "14.3.0",
     "std-env": "4.3.0",
